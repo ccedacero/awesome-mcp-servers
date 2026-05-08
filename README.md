@@ -219,6 +219,7 @@ Official integrations are maintained by companies building production ready MCP 
 - **[Notion](https://github.com/makenotion/notion-mcp-server)** - Notion official MCP server
 - **[Notte](https://github.com/nottelabs/notte/tree/main/packages/notte-mcp)** - Leverage Notte Web AI agents & cloud browser sessions for scalable browser automation & scraping workflows
 - **[Norman Finance](https://github.com/norman-finance/norman-mcp-server)** - MCP server for managing accounting and taxes with Norman Finance.
+- **[NYC Property Intel](https://github.com/ccedacero/nyc-property-intel)** - MCP server giving Claude AI access to 22+ NYC public-record databases (DOB, HPD, ECB, ACRIS, DOF, 311, FDNY, NYPD, etc.) for real estate due diligence in plain English. Try without install at nycpropertyintel.com/chat.
 - **[OceanBase](https://github.com/oceanbase/mcp-oceanbase)** - MCP Server for OceanBase database and its tools
 - **[Octagon](https://github.com/OctagonAI/octagon-mcp-server)** - Deliver real-time investment research with extensive private and public market data.
 - **[Octocode](https://github.com/bgauryy/octocode-mcp)** - Leading AI-powered code assistant for advanced research, analysis and discovery across GitHub Repositories in large ecosystems
